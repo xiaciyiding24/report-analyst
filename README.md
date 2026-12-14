@@ -169,3 +169,6 @@ python -m pytest tests/test_financials.py -v
 ```bash
 pip install -r requirements.txt
 ```
+## English
+
+**Listed-company periodic-report analyst (v1.2).** Given a stock code and reporting period, automatically fetches the matching quarterly/semiannual/annual reports (three statements, key indicators, earnings preannouncements, filing links) and related news sentiment; runs vertical comparisons (YoY/QoQ/multi-period trends/account-movement radar), horizontal peer benchmarking with percentile ranks, five-dimension quant scoring (profitability/growth/solvency/operations/cash flow) with rating history, and a financial red-flag check (cash-flow divergence, receivables/inventory anomalies, goodwill, audit opinions, dividend plans).
