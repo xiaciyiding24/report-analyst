@@ -1,5 +1,17 @@
 # 上市公司定期报告解读 Skill
 
+<a id="top"></a>
+
+![封面：上市公司 定期报告解读 — Listed Company Report Analyst](assets/cover.png)
+
+> **中文** · 自动取财报 → 纵横对比 → 五维评分 → 红旗体检，一键导出六种格式研究报告。
+>
+> **English** · Automatic listed-company periodic-report analysis: fetch reports, compare across periods and peers, run five-dimension scoring and red-flag checks, and export six report formats.
+
+**中文** · [English](#english)
+
+---
+
 **版本：** v1.2.0  
 **技能名称：** report-analyst  
 **功能：** 自动获取上市公司定期报告（季报/半年报/年报），进行全面的纵向+横向对比分析，量化评分，导出多种格式文件，并支持知识库同步。
@@ -172,3 +184,5 @@ pip install -r requirements.txt
 ## English
 
 **Listed-company periodic-report analyst (v1.2).** Given a stock code and reporting period, automatically fetches the matching quarterly/semiannual/annual reports (three statements, key indicators, earnings preannouncements, filing links) and related news sentiment; runs vertical comparisons (YoY/QoQ/multi-period trends/account-movement radar), horizontal peer benchmarking with percentile ranks, five-dimension quant scoring (profitability/growth/solvency/operations/cash flow) with rating history, and a financial red-flag check (cash-flow divergence, receivables/inventory anomalies, goodwill, audit opinions, dividend plans).
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
