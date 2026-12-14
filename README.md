@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/report-analyst。阅读 SKILL.md 后，用 report-analyst 解读贵州茅台最新年报，并导出研报。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/report-analyst.git`，把仓库根目录（`SKILL.md` 所在处）放入你的 Agent Skills 目录。
+
+**环境**：Python · 依赖见 requirements.txt · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 **版本：** v1.2.0  
 **技能名称：** report-analyst  
 **功能：** 自动获取上市公司定期报告（季报/半年报/年报），进行全面的纵向+横向对比分析，量化评分，导出多种格式文件，并支持知识库同步。
