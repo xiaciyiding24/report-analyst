@@ -4,9 +4,9 @@
 
 ![封面：上市公司 定期报告解读 — Listed Company Report Analyst](assets/cover.png)
 
-> **中文** · 自动取财报 → 纵横对比 → 五维评分 → 红旗体检，一键导出六种格式研究报告。
+> **中文** · 上市公司财报解读：自动取定期报告，纵向趋势 + 同业对标 + 五维量化评分 + 财务红旗体检
 >
-> **English** · Automatic listed-company periodic-report analysis: fetch reports, compare across periods and peers, run five-dimension scoring and red-flag checks, and export six report formats.
+> **English** · Listed-company report analyst: auto-fetch filings, multi-period trends, peer benchmarking, five-dimension quant scoring and financial red-flag checks
 
 **中文** · [English](#english)
 
