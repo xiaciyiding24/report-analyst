@@ -215,3 +215,11 @@ pip install -r requirements.txt
 **Listed-company periodic-report analyst (v1.2).** Given a stock code and reporting period, automatically fetches the matching quarterly/semiannual/annual reports (three statements, key indicators, earnings preannouncements, filing links) and related news sentiment; runs vertical comparisons (YoY/QoQ/multi-period trends/account-movement radar), horizontal peer benchmarking with percentile ranks, five-dimension quant scoring (profitability/growth/solvency/operations/cash flow) with rating history, and a financial red-flag check (cash-flow divergence, receivables/inventory anomalies, goodwill, audit opinions, dividend plans).
 
 <p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
+
+---
+
+## License / 许可
+
+MIT License © 2026 xiaciyiding24 · 可自由使用、复制、修改、合并、发布、分发、再许可及销售，须保留版权与许可声明。见 [LICENSE](LICENSE)。
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>

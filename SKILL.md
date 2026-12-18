@@ -47,6 +47,9 @@ description: >
   Dify、Notion、语雀、思源、flomo、Obsidian、财报知识库、定期报告对比、
   批量分析、批量财报、评分排行、评分历史、跨期评分、history、
   上市公司分析、基本面分析、earnings report、annual report analysis。
+license: MIT
+author: "Skill of Me"
+allowed-tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch, WebSearch
 ---
 
 # report-analyst — 上市公司定期报告解读器

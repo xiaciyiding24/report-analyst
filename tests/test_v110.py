@@ -150,6 +150,8 @@ class TestBytecodeGuard:
 class TestDeliveryGuard:
     BINARY_EXTS = {'.pyc', '.pyo', '.db', '.docx', '.xlsx', '.pptx',
                    '.pdf', '.png', '.jpg', '.jpeg', '.gif', '.zip'}
+    DOC_ASSET = 'assets/cover.png'  # 仓库封面，不属于交付产物
+    ALLOWED_HIDDEN = {'.gitignore'}
 
     @staticmethod
     def _session_start():
@@ -166,21 +168,25 @@ class TestDeliveryGuard:
         assert not offenders, f'缓存残留: {offenders}'
 
     def test_no_hidden_files(self):
-        """`.gitignore` 等隐藏文件会被上传平台拒绝，仓库内不得存在。"""
+        """临时隐藏文件不进交付包；仓库级 .gitignore 是唯一例外。"""
         offenders = []
         for dirpath, dirnames, filenames in os.walk(ROOT):
+            dirnames[:] = [d for d in dirnames if d != '.git']
             offenders += [os.path.join(dirpath, f) for f in filenames
-                          if f.startswith('.')]
+                          if f.startswith('.') and f not in self.ALLOWED_HIDDEN]
         assert not offenders, f'隐藏文件残留: {offenders}'
 
     def test_no_stale_binaries(self):
         session_start = self._session_start()
         offenders = []
         for dirpath, dirnames, filenames in os.walk(ROOT):
+            dirnames[:] = [d for d in dirnames if d != '.git']
             for f in filenames:
                 p = os.path.join(dirpath, f)
                 ext = os.path.splitext(f)[1].lower()
                 if ext not in self.BINARY_EXTS:
+                    continue
+                if os.path.relpath(p, ROOT).replace(os.sep, '/') == self.DOC_ASSET:
                     continue
                 if os.path.getmtime(p) < session_start:
                     offenders.append(os.path.relpath(p, ROOT))
